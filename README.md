@@ -7,7 +7,7 @@ This project demonstrates how to set up a complete Active Directory environment 
 
 **Active Directory (AD):** A service/database that records information on users, applications, groups, and other network devices. It's used for centralized monitoring through a domain controller.
 
-## Lab Environment
+## 💻Lab Environment
 
 ### Virtual Machines (5 Total)
 - **Ubuntu Server** - Splunk Server (SIEM Platform)
@@ -25,7 +25,7 @@ This project demonstrates how to set up a complete Active Directory environment 
 - Sysmon (Already Installed)
 - Wazuh (Already Installed)
 
-## Step-by-Step Configuration
+## 🔨Step-by-Step Configuration
 
 ### 1. Network Configuration
 - I already created a NAT network for VM communication
@@ -39,7 +39,7 @@ This project demonstrates how to set up a complete Active Directory environment 
 
 ### 3. Active Directory Setup
 
-#### Windows Server Configuration
+#### a)Windows Server Configuration
 1. Open Command Prompt and verify the server IP with `ipconfig`
 2. Ping the Splunk server to verify connectivity
 3. In Server Manager:
@@ -56,7 +56,7 @@ This project demonstrates how to set up a complete Active Directory environment 
    - Create a new forest with a domain name of your choice
    - Set a password and complete installation (server will restart)
 
-#### User and Organizational Unit Creation
+#### b)User and Organizational Unit Creation
 1. Open Server Manager → Tools → "Active Directory Users and Computers"
 2. Create organizational units (OUs):
    - I created "HR" and "IT" departments.
@@ -68,7 +68,7 @@ This project demonstrates how to set up a complete Active Directory environment 
 ![AD](./Images/Obloom.PNG) 
 
 
-### 4. Attack Simulation - Brute Force Attack
+### 4. 💀Attack Simulation - Brute Force Attack
 
 #### Tools Used
 **Crowbar:** A Linux tool for brute force attacks against network services (SSH, RDP, VNC, etc.)
@@ -110,7 +110,7 @@ This project demonstrates how to set up a complete Active Directory environment 
 - Detected failed logon attempts (Event ID 4625) on Splunk
 - Successfully identified and logged attack patterns in SIEM
 
-## Skills Demonstrated
+## 📌Skills Demonstrated
 
 ### 1) SIEM Integration
 - Configured Splunk to ingest logs from multiple sources (Windows, Linux)
