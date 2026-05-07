@@ -130,7 +130,7 @@ This project demonstrates how to set up a complete Active Directory environment 
 ### 4) Threat Detection
 - Identified suspicious activity (brute force attempts, unauthorized access)
 - Analyzed security events using event codes and source telemetry
-- Created alerts for security anomalies
+- Created alerts for security anomalies.
 
 ### 5) Networking & Infrastructure
 - Configured VM networks with NAT for proper communication
